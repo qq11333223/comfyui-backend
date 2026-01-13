@@ -1,0 +1,12 @@
+{
+  "name": "comfyui-backend",
+  "version": "1.0.0",
+  "description": "ComfyUI GPU 计费后端服务",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}
